@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">microg awaji</string>
+    <string name="open_accessibility">Open Accessibility Settings</string>
+    <string name="accessibility_description">Guided setup service for microg awaji by Ahmed Awaji.</string>
+</resources>
